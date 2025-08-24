@@ -1,0 +1,81 @@
+import type { Job, ContactQuery } from './definitions';
+
+export let jobs: Job[] = [
+  {
+    id: '1',
+    title: 'Senior Frontend Developer',
+    companyName: 'Innovate Inc.',
+    companyLogoUrl: 'https://placehold.co/100x100/3F51B5/FFFFFF.png?text=I',
+    location: 'San Francisco, CA',
+    description: 'We are looking for a seasoned Frontend Developer to build beautiful and performant user interfaces. You will be working with a modern tech stack including React, TypeScript, and Next.js.',
+    experience: '5+ years',
+    applyUrl: '#',
+    featured: true,
+    createdAt: new Date('2023-10-26T10:00:00Z').toISOString(),
+  },
+  {
+    id: '2',
+    title: 'Backend Engineer (Node.js)',
+    companyName: 'DataStream Solutions',
+    companyLogoUrl: 'https://placehold.co/100x100/009688/FFFFFF.png?text=D',
+    location: 'New York, NY',
+    description: 'Join our backend team to build and scale our data processing pipelines. Expertise in Node.js, Express, and database management is required.',
+    experience: '3-5 years',
+    applyUrl: '#',
+    featured: true,
+    createdAt: new Date('2023-10-25T14:30:00Z').toISOString(),
+  },
+  {
+    id: '3',
+    title: 'Full-Stack Developer',
+    companyName: 'CloudSphere',
+    companyLogoUrl: 'https://placehold.co/100x100/757575/FFFFFF.png?text=C',
+    location: 'Austin, TX (Remote)',
+    description: 'We are hiring a versatile Full-Stack Developer to work on both our client-facing applications and our internal tools. A passion for creating seamless user experiences is a must.',
+    experience: '4+ years',
+    applyUrl: '#',
+    featured: false,
+    createdAt: new Date('2023-10-24T11:00:00Z').toISOString(),
+  },
+  {
+    id: '4',
+    title: 'DevOps Engineer',
+    companyName: 'SecureNet',
+    companyLogoUrl: 'https://placehold.co/100x100/F44336/FFFFFF.png?text=S',
+    location: 'Boston, MA',
+    description: 'Help us maintain and improve our cloud infrastructure. Experience with AWS, Docker, and Kubernetes is essential for this role.',
+    experience: '5+ years',
+    applyUrl: '#',
+    featured: false,
+    createdAt: new Date('2023-10-23T09:00:00Z').toISOString(),
+  },
+    {
+    id: '5',
+    title: 'UX/UI Designer',
+    companyName: 'PixelPerfect',
+    companyLogoUrl: 'https://placehold.co/100x100/E91E63/FFFFFF.png?text=P',
+    location: 'Los Angeles, CA',
+    description: 'We are looking for a creative UX/UI Designer to craft intuitive and visually appealing interfaces for our mobile and web applications. A strong portfolio is required.',
+    experience: '3+ years',
+    applyUrl: '#',
+    featured: false,
+    createdAt: new Date('2023-10-22T16:45:00Z').toISOString(),
+  },
+];
+
+export let contactQueries: ContactQuery[] = [
+    {
+        id: '1',
+        name: 'Alice Johnson',
+        email: 'alice.j@example.com',
+        message: 'I have a question about the Senior Frontend Developer position. Can you provide more details about the team size?',
+        createdAt: new Date('2023-10-27T11:00:00Z').toISOString(),
+    },
+    {
+        id: '2',
+        name: 'Bob Williams',
+        email: 'bob.w@example.com',
+        message: 'Interested in partnership opportunities. Who can I contact?',
+        createdAt: new Date('2023-10-26T15:20:00Z').toISOString(),
+    }
+];
